@@ -23,6 +23,7 @@
       radial-gradient(ellipse at top, #2a1f63, #0d0a24 72%);
     background-attachment: fixed;
   }
+  body.world .modal-card { color: var(--text); }
   .world-head {
     max-width: 1200px; margin: 0 auto; padding: 18px 120px 12px 18px;
     display: flex; align-items: center; gap: 18px;
@@ -135,8 +136,8 @@
     <button class="planet" type="button" data-modal="p-ppdata" style="--x:63.7; --y:85.9; --r:5.7">
       <span class="p-label">personal-project-data</span>
     </button>
-    <button class="planet" type="button" data-modal="p-uncharted" style="--x:83.7; --y:85.1; --r:6.7">
-      <span class="p-label">???</span>
+    <button class="planet" type="button" data-modal="p-docentrip" style="--x:83.7; --y:85.1; --r:6.7">
+      <span class="p-label">Docentrip</span>
     </button>
   </div>
 
@@ -153,7 +154,7 @@
     <button class="tag" type="button" data-modal="p-blockchain">blockchain</button>
     <button class="tag" type="button" data-modal="p-capstone">Student-Communication-app-with-firebase</button>
     <button class="tag" type="button" data-modal="p-ppdata">personal-project-data</button>
-    <button class="tag" type="button" data-modal="p-uncharted">???</button>
+    <button class="tag" type="button" data-modal="p-docentrip">Docentrip</button>
   </nav>
 </main>
 
@@ -271,11 +272,13 @@
   <div class="m-links"><a class="btn primary" href="https://github.com/WhoisHOO/personal-project-data" target="_blank" rel="noopener">Visit repo &#9656;</a></div>
 </template>
 
-<template id="p-uncharted">
-  <p class="m-kicker">PLANET &middot; UNCHARTED</p>
-  <h2 class="m-title">???</h2>
-  <p class="m-meta">&ldquo;reserved for the next repository&rdquo;</p>
-  <p>No repository has claimed this world yet. The next project lands here.</p>
+<template id="p-docentrip">
+  <p class="m-kicker">PLANET</p>
+  <h2 class="m-title">Docentrip</h2>
+  <p class="m-meta">&ldquo;a world that tells its stories as you drive past&rdquo;</p>
+  <p>An in-car audio docent for Hyundai&rsquo;s Pleos Connect. As the car nears a landmark on the route, its story plays, one at a time, so eyes stay on the road. It pauses in reverse, waits out navigation turns, and takes steering-wheel keys and voice commands. Built with a UX designer for the Hyundai Motor Group in-vehicle app challenge (2026).</p>
+  <dl class="kv"><dt>CAPITAL</dt><dd>master</dd><dt>MOONS</dt><dd>none</dd><dt>TECH</dt><dd>Kotlin</dd></dl>
+  <div class="m-links"><a class="btn primary" href="https://github.com/WhoisHOO/pleos-app-challenge" target="_blank" rel="noopener">Visit repo &#9656;</a></div>
 </template>
 
 <script src="assets/js/hoo.js"></script>
